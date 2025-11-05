@@ -31,6 +31,7 @@
            const inpWeight=document.getElementById('weightinp').value=""
            const inpHeight=document.getElementById("heightinp").value=""
            const inpAge=document.getElementById("ageinp").value=""
+           document.getElementById("result").innerHTML = "";
          
            
         }
